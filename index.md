@@ -1,6 +1,6 @@
 # Drayton Valley Ford
 
-Ford dealership in AB. AI-readable inventory mirror, about 44 vehicles.
+Ford dealership in Drayton Valley. AI-readable inventory mirror, about 36 vehicles.
 
 - Official website: https://www.draytonvalleyford.com
 - Used vehicles: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/

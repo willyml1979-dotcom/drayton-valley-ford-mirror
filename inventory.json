@@ -1,18 +1,10 @@
 {
   "dealership": "Drayton Valley Ford",
-  "generated_at": "2026-11-18T17:04:11",
-  "vehicle_count": 44,
+  "generated_at": "2026-12-09T17:33:31",
+  "vehicle_count": 36,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Used2017FordFusionSE",
-      "vin": "3FA6P0H78HR135395",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/e714c3e4f21f.html",
-      "condition": "used",
-      "price": 13178.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Used2017FordFusionSE",
       "vin": "3FA6P0H78HR135395",
@@ -22,27 +14,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2019FordF-150XLT",
-      "vin": "1FTFX1E4XKKF04862",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/d9ee64df53a4.html",
+      "name": "Used2019JeepGrand CherokeeAltitude",
+      "vin": "1C4RJFAG2KC736491",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/041559e22874.html",
       "condition": "used",
-      "price": 30623.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2020FordEcoSportTitanium",
-      "vin": "MAJ6S3KLXLC332923",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/26191cbd8610.html",
-      "condition": "used",
-      "price": 18178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2020FordEcoSportTitanium",
-      "vin": "MAJ6S3KLXLC332923",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/1801891faaa7.html",
-      "condition": "used",
-      "price": 18178.0,
+      "price": 28178.0,
       "price_currency": "CAD"
     },
     {
@@ -51,14 +27,6 @@
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/002d4dfa013b.html",
       "condition": "used",
       "price": 24178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2021Ram1500 ClassicWarlock",
-      "vin": "1C6RR7LT8MS511775",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/64969b1c02d5.html",
-      "condition": "used",
-      "price": 34178.0,
       "price_currency": "CAD"
     },
     {
@@ -71,14 +39,6 @@
     },
     {
       "name": "Used2022FordF-150XLT",
-      "vin": "1FTFW1E85NKD46862",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/8c25040bc576.html",
-      "condition": "used",
-      "price": 39178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2022FordF-150XLT",
       "vin": "1FTFW1E80NKE09236",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/434f8252191b.html",
       "condition": "used",
@@ -86,35 +46,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2022KiaSorento",
-      "vin": "5XYRHDLF9NG147393",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/b385c28ecc31.html",
-      "condition": "used",
-      "price": 29178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2023FordBroncoOuter Banks",
-      "vin": "1FMDE5DH3PLB57395",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/985763b5e1f4.html",
-      "condition": "used",
-      "price": 50623.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Used2024FordF-150Lariat",
-      "vin": "1FTFW5L83RFA66172",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/61734448040e.html",
+      "vin": "1FTFW5L86RFA99831",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/3440a46a344a.html",
       "condition": "used",
-      "price": 59777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2025FordBronco SportBig Bend",
-      "vin": "3FMCR9BN9SRE78383",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/9f63a38c36df.html",
-      "condition": "used",
-      "price": 30178.0,
+      "price": 52178.0,
       "price_currency": "CAD"
     },
     {
@@ -123,14 +59,6 @@
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/eaa66da50c39.html",
       "condition": "used",
       "price": 30178.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2025FordSuper Duty F-350 SRWLariat",
-      "vin": "1FT8W3BT1SED90946",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/2f39b2417ab4.html",
-      "condition": "used",
-      "price": 93178.0,
       "price_currency": "CAD"
     },
     {
@@ -146,15 +74,23 @@
       "vin": "1GT4UME70SF167199",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/0fb5a59c9788.html",
       "condition": "used",
-      "price": 60777.0,
+      "price": 62178.0,
       "price_currency": "CAD"
     },
     {
       "name": "Used2025HyundaiVenuePreferred",
       "vin": "KMHRC8A3XSU364844",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/a3d373df6086.html",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/5857e0abf3a2.html",
       "condition": "used",
-      "price": 21623.0,
+      "price": 19178.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2026FordBroncoBig Bend",
+      "vin": "1FMDE7BH9TLA55785",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/9750970558d6.html",
+      "condition": "used",
+      "price": 52777.0,
       "price_currency": "CAD"
     },
     {
