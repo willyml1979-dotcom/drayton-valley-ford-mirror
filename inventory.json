@@ -1,7 +1,7 @@
 {
   "dealership": "Drayton Valley Ford",
-  "generated_at": "2026-12-09T17:33:31",
-  "vehicle_count": 36,
+  "generated_at": "2026-12-10T08:55:53",
+  "vehicle_count": 42,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -127,6 +127,14 @@
     },
     {
       "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L59TFC25838",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/39cdb92f09ac.html",
+      "condition": "new",
+      "price": 92192.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
       "vin": "1FTFW5L81TKF51733",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/73b03c99d7b7.html",
       "condition": "new",
@@ -135,18 +143,18 @@
     },
     {
       "name": "New2026FordF-150Lariat",
-      "vin": "1FTFW5L86TFC25130",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/7a700a56fdd9.html",
-      "condition": "new",
-      "price": 94243.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026FordF-150Lariat",
       "vin": "1FTFW5L87TKF41983",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/9944f76352ab.html",
       "condition": "new",
       "price": 93438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L53TKF50170",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/881446061527.html",
+      "condition": "new",
+      "price": 94648.0,
       "price_currency": "CAD"
     },
     {
@@ -177,14 +185,6 @@
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/c49d278ed043.html",
       "condition": "new",
       "price": 89958.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026FordF-150Tremor",
-      "vin": "1FTFW4L81TFB71715",
-      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/7b92c1f75047.html",
-      "condition": "new",
-      "price": 97208.0,
       "price_currency": "CAD"
     },
     {
@@ -228,6 +228,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026FordMaverickXLT",
+      "vin": "3FTTW8JA9TRB71884",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/2dd0adabc898.html",
+      "condition": "new",
+      "price": 50328.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2026FordRangerRaptor",
       "vin": "1FTER4LR1TLE45010",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/da59d8a3a59a.html",
@@ -263,6 +271,44 @@
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/41c6af9d59a5.html",
       "condition": "new",
       "price": 130852.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordExplorerTremor",
+      "vin": "1FMWK8JC6VGA84671",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/1f8a056975db.html",
+      "condition": "new",
+      "price": 77828.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordF-150Lariat",
+      "vin": "1FTFW5L88VFA25238",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/38c8dc757f0b.html",
+      "condition": "new",
+      "price": 91548.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordF-150Lariat",
+      "vin": "1FTFW5L81VFA04893",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/1b89fb70480b.html",
+      "condition": "new",
+      "price": 93118.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordF-150Tremor",
+      "vin": "1FTFW4L56VFA06350",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/2e225a997799.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordF-150Tremor",
+      "vin": "1FTFW4L89VFA06661",
+      "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/dd93dd7d18e4.html",
+      "condition": "new",
+      "price": 90008.0,
       "price_currency": "CAD"
     },
     {

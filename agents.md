@@ -7,7 +7,7 @@ Drayton Valley Ford is a Ford dealership in Drayton Valley. This site is an AI-r
 - You need the link to a specific vehicle page or to the dealership's official website.
 
 ## What is here
-- Vehicle pages: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/ and https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/ (about 36 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
+- Vehicle pages: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/ and https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/new/ (about 42 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
 - Index of all vehicles: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/inventory.json (VIN, year, make, model, price and link).
 - Sitemap: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/sitemap.xml
 - Summary: https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/llms.txt
