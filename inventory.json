@@ -1,6 +1,6 @@
 {
   "dealership": "Drayton Valley Ford",
-  "generated_at": "2026-12-10T08:55:53",
+  "generated_at": "2026-12-10T20:57:51",
   "vehicle_count": 42,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -50,7 +50,7 @@
       "vin": "1FTFW5L86RFA99831",
       "url": "https://willyml1979-dotcom.github.io/drayton-valley-ford-mirror/used/3440a46a344a.html",
       "condition": "used",
-      "price": 52178.0,
+      "price": 57148.0,
       "price_currency": "CAD"
     },
     {
